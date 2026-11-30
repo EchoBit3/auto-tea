@@ -98,7 +98,8 @@ fun onGoogleSignInClicked(
     onAuthSuccess: () -> Unit,
     onAuthError: (String) -> Unit,
     scope: CoroutineScope,
-    onAuthCancelled: () -> Unit = {}
+    onAuthCancelled: () -> Unit = {},
+    forceAccountSelection: Boolean = false
 ) {
     val clientId = try {
         context.getString(R.string.default_web_client_id)
@@ -118,6 +119,9 @@ fun onGoogleSignInClicked(
 
     scope.launch {
         try {
+            if (forceAccountSelection) {
+                runCatching { credentialManager.clearCredentialState(ClearCredentialStateRequest()) }
+            }
             val credential = credentialManager.getCredential(activity, request).credential
             if (credential is CustomCredential && credential.type == TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
                 val idToken = GoogleIdTokenCredential.createFrom(credential.data).idToken

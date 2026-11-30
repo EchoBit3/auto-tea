@@ -79,8 +79,10 @@
     <string name="auth_title">Bienvenido a RoverLink</string>
     <string name="auth_subtitle">Inicia sesión con tu cuenta de Google para acceder a la cabina de control Bluetooth y Wi-Fi.</string>
     <string name="auth_google_button">Continuar con Google</string>
+    <string name="auth_create_account_google_button">Crear cuenta nueva con Google</string>
     <string name="auth_signing_in">Verificando sesión…</string>
-    <string name="auth_security_note">Autenticación segura mediante Google Identity y sesión controlada por dispositivo.</string>
+    <string name="auth_creating_account">Creando cuenta con Google…</string>
+    <string name="auth_security_note">Autenticación y registro seguro mediante Google Identity con sesión controlada por dispositivo.</string>
     <string name="auth_sign_out">Cerrar sesión</string>
     <string name="auth_account_section">Cuenta</string>
     <string name="auth_operator_fallback">Operador RoverLink</string>
