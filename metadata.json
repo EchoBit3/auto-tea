@@ -1,0 +1,6 @@
+{
+  "name": "RoverLink",
+  "description": "Control remoto de hardware y vehículos RC mediante Bluetooth Classic (SPP) y Wi-Fi (TCP, UDP y HTTP) con joystick, cruceta, control de velocidad PWM y terminal serial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

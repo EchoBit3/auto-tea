@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">RoverLink</string>
+
+    <!-- Navigation -->
+    <string name="nav_cockpit">Cabina</string>
+    <string name="nav_connection">Conexión</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_settings">Mapeo</string>
+
+    <!-- Connection Status -->
+    <string name="status_disconnected">DESCONECTADO</string>
+    <string name="status_connecting">CONECTANDO…</string>
+    <string name="status_connected">ENLAZADO</string>
+    <string name="status_error">ERROR DE ENLACE</string>
+    <string name="action_connect">Conectar</string>
+    <string name="action_disconnect">Desconectar</string>
+
+    <!-- Cockpit -->
+    <string name="cockpit_horn">Claxon</string>
+    <string name="cockpit_hazard">Balizas de emergencia</string>
+    <string name="cockpit_ultrasonic_toggle">Sensores ultrasónicos frontales</string>
+    <string name="help_mode_title">Guía de Controles</string>
+    <string name="help_overlay_hint">Toca cualquier etiqueta para ver sus comandos TX/RX.</string>
+    <string name="help_mode_exit">Cerrar</string>
+
+    <!-- Connection Screen -->
+    <string name="conn_tab_bluetooth">Bluetooth</string>
+    <string name="conn_tab_wifi">Wi-Fi</string>
+    <string name="conn_bt_permission_title">Permisos de Bluetooth requeridos</string>
+    <string name="conn_bt_permission_desc">Autoriza el acceso a dispositivos cercanos para descubrir y enlazar módulos HC-05, HC-06 o ESP32 por SPP.</string>
+    <string name="conn_bt_grant_btn">Conceder permisos</string>
+    <string name="conn_bt_disabled_title">Bluetooth desactivado</string>
+    <string name="conn_bt_disabled_desc">Activa la radio Bluetooth del dispositivo para buscar controladores.</string>
+    <string name="conn_bt_enable_btn">Activar Bluetooth</string>
+    <string name="conn_bt_unavailable">Este dispositivo no dispone de hardware Bluetooth.</string>
+    <string name="conn_bt_paired_section">DISPOSITIVOS VINCULADOS</string>
+    <string name="conn_bt_discovered_section">DISPOSITIVOS ENCONTRADOS</string>
+    <string name="conn_bt_scan_start">Escanear</string>
+    <string name="conn_bt_scan_stop">Detener</string>
+    <string name="conn_bt_empty_paired">No hay dispositivos vinculados. Vincula tu módulo HC-05/ESP32 en Ajustes de Android o inicia un escaneo.</string>
+
+    <string name="conn_wifi_protocol">PROTOCOLO DE TRANSPORTE</string>
+    <string name="conn_wifi_host_label">Dirección IP / Host</string>
+    <string name="conn_wifi_port_label">Puerto</string>
+    <string name="conn_wifi_path_label">Ruta HTTP (usa {cmd})</string>
+    <string name="conn_wifi_profile_name_label">Nombre del perfil</string>
+    <string name="conn_wifi_save_profile">Guardar perfil</string>
+    <string name="conn_wifi_saved_profiles">PERFILES GUARDADOS</string>
+    <string name="conn_wifi_status_active">Wi-Fi activo</string>
+    <string name="conn_wifi_status_inactive">Sin conexión Wi-Fi activa</string>
+
+    <!-- Terminal Screen -->
+    <string name="terminal_title">Monitor Serial TX / RX</string>
+    <string name="terminal_filter_all">Todos</string>
+    <string name="terminal_filter_tx">TX</string>
+    <string name="terminal_filter_rx">RX</string>
+    <string name="terminal_filter_sys">Sistema</string>
+    <string name="terminal_clear">Limpiar</string>
+    <string name="terminal_input_hint">Comando raw (ej. F, S, V, M)…</string>
+    <string name="terminal_send">Enviar</string>
+    <string name="terminal_empty">Sin tráfico aún. Los paquetes enviados y recibidos aparecerán aquí en tiempo real.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Ajustes y Mapeo</string>
+    <string name="settings_visibility_section">CONTROLES OPCIONALES EN CABINA</string>
+    <string name="settings_show_hazard">Mostrar botón de balizas</string>
+    <string name="settings_show_terminal_shortcut">Mostrar comando activo y Terminal</string>
+    <string name="settings_behavior_section">TRANSMISIÓN Y CABINA</string>
+    <string name="settings_repeat_label">Envío continuo al mantener</string>
+    <string name="settings_terminator_label">Terminador de línea</string>
+    <string name="settings_haptic_label">Vibración háptica en controles</string>
+    <string name="settings_keep_screen_on">Mantener pantalla encendida</string>
+    <string name="settings_mapping_section">MAPA DE COMANDOS (CARÁCTER / CADENA)</string>
+    <string name="settings_restore_defaults">Restaurar comandos por defecto</string>
+    <string name="settings_protocol_guide">GUÍA RÁPIDA ARDUINO / ESP32</string>
+
+    <!-- Authentication -->
+    <string name="auth_badge">ACCESO VERIFICADO</string>
+    <string name="auth_title">Bienvenido a RoverLink</string>
+    <string name="auth_subtitle">Inicia sesión con tu cuenta de Google para acceder a la cabina de control Bluetooth y Wi-Fi.</string>
+    <string name="auth_google_button">Continuar con Google</string>
+    <string name="auth_signing_in">Verificando sesión…</string>
+    <string name="auth_security_note">Autenticación segura mediante Google Identity y sesión controlada por dispositivo.</string>
+    <string name="auth_sign_out">Cerrar sesión</string>
+    <string name="auth_account_section">Cuenta</string>
+    <string name="auth_operator_fallback">Operador RoverLink</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_rover_banner">Ilustración técnica del chasis de vehículo RC con enlaces inalámbricos</string>
+    <string name="cd_delete_profile">Eliminar perfil</string>
+    <string name="cd_refresh_bt">Actualizar dispositivos</string>
+</resources>
